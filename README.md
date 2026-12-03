@@ -11,7 +11,7 @@
 
 <p><a href="https://www.linkedin.com/in/supul-savinda-155967379/"><img src="assets/btn-linkedin.svg" width="29.3%" alt="LinkedIn" /></a><a href="mailto:supulsavinda12@gmail.com"><img src="assets/btn-email.svg" width="29.3%" alt="Email" /></a><a href="https://github.com/supulsavinda"><img src="assets/btn-github.svg" width="29.3%" alt="GitHub" /></a></p>
 
-<p><img src="assets/about.svg" width="88%" alt="About me: studying BSc (Hons) Artificial Intelligence and Data Science at Robert Gordon University; interested in machine learning, NLP and computing power; I code in Python, SQL, Java and JavaScript; I build interfaces with JavaFX and HTML." /></p>
+<p><img src="assets/about.svg" width="88%" alt="About me: studying BSc (Hons) Artificial Intelligence and Data Science at Robert Gordon University; interested in machine learning and computing power; I code in Python, SQL, Java and JavaScript; I build interfaces with JavaFX and HTML." /></p>
 
 <!-- Projects: add them to PROJECTS in draw_assets.py, re-run it, then uncomment and fill in:
 <p><img src="assets/projects.svg" width="88%" alt="Projects" /></p>
