@@ -20,7 +20,7 @@
 
 <p><img src="https://raw.githubusercontent.com/supulsavinda/supulsavinda/output/stats-streak-languages.svg" width="88%" alt="My contribution streak and the languages I know: Python, Java, SQL, JavaScript and HTML." /></p>
 
-<p><img src="assets/stack.svg" width="88%" alt="My toolbox. Languages: Python, Java, JavaScript, SQL, HTML. Frameworks and tools: JavaFX, Git, GitHub." /></p>
+<p><img src="assets/stack.svg" width="88%" alt="My toolbox. Languages: Python, Java, JavaScript, SQL, HTML, R. Frameworks and tools: JavaFX, Git, GitHub." /></p>
 
 <p><img src="https://raw.githubusercontent.com/supulsavinda/supulsavinda/output/snake.svg" width="88%" alt="A snake eating my contribution graph" /></p>
 
